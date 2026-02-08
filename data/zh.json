@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "titulo_historia": "语言分析",
+    "autor": "Usuario",
+    "fecha": "2026-02-08"
+  },
+  "titulo": "语言分析",
+  "conectores_logicos": [
+    {
+      "termino": "一边...一边... / 当...的时候",
+      "explicacion": "表示同时性；两个动作在同一时间发生。",
+      "ejemplo": "一个周五晚上，他们一边在图书馆查阅一些古老的地图，一边发现了一个关于'水晶瀑布'的线索..."
+    },
+    {
+      "termino": "不过 / 然而",
+      "explicacion": "表达两个想法或情况之间的对比或对立。",
+      "ejemplo": "他们知道自己手里有一个视觉宝藏。不过，他们决定不把具体位置分享到社交媒体上..."
+    },
+    {
+      "termino": "而 / 至于",
+      "explicacion": "用于引出另一个人的行动或视角，通常用于对比或补充信息。",
+      "ejemplo": "瓦莱里娅呢，则忙着给那些奇异的蝴蝶拍照..."
+    },
+    {
+      "termino": "尽管 / 虽然",
+      "explicacion": "引出一个不妨碍主要动作发生的情况；表达对比或克服的困难。",
+      "ejemplo": "尽管害怕，两人都保持了冷静。"
+    },
+    {
+      "termino": "突然",
+      "explicacion": "表示事件序列中一个突然或意外的变化。",
+      "ejemplo": "突然，小路在一堵坚固的岩壁前消失了。"
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "分享",
+      "explicacion": "与他人共同参与或拥有某物。",
+      "ejemplo": "瓦莱里娅和马特奥一直分享着同样的热情..."
+    },
+    {
+      "termino": "发现",
+      "explicacion": "找到正在寻找或意外出现的人或物。",
+      "ejemplo": "...发现了一个关于'水晶瀑布'的线索。"
+    },
+    {
+      "termino": "准备",
+      "explicacion": "为某个目的提前组织或安排好某事。",
+      "ejemplo": "他们想都没想，就准备好了装备..."
+    },
+    {
+      "termino": "沿着 / 跟着",
+      "explicacion": "跟在某人或某物后面移动；继续某个方向或路线。",
+      "ejemplo": "'我们必须沿着河流向北走'..."
+    },
+    {
+      "termino": "发现",
+      "explicacion": "找到、发现或了解到某个未知或隐藏的事物。",
+      "ejemplo": "拨开叶子，他们发现了一个由水流冲刷出的天然隧道..."
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "未知的",
+      "explicacion": "不为人知或不熟悉的。",
+      "ejemplo": "...探索未知的地方。"
+    },
+    {
+      "termino": "古老的",
+      "explicacion": "属于过去时代的，非常古老的。",
+      "ejemplo": "...一边查阅一些古老的地图..."
+    },
+    {
+      "termino": "茂密的",
+      "explicacion": "浓密、紧凑，元素非常密集。",
+      "ejemplo": "植被很茂密..."
+    },
+    {
+      "termino": "奇异的 / 异域的",
+      "explicacion": "外来的，因其不常见而显得稀有或引人注目。",
+      "ejemplo": "...给那些奇异的蝴蝶拍照..."
+    },
+    {
+      "termino": "令人惊叹的",
+      "explicacion": "因其规模、美丽或强度而引起极大钦佩或惊讶的。",
+      "ejemplo": "水从令人惊叹的高度落下..."
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "热情",
+      "explicacion": "非常强烈的感情，对某事的强烈倾向或热情。",
+      "ejemplo": "瓦莱里娅和马特奥一直分享着同样的热情..."
+    },
+    {
+      "termino": "传说",
+      "explicacion": "融合了真实和奇幻元素的民间叙事，代代相传。",
+      "ejemplo": "根据当地传说，这个瀑布一年中只有三天可见..."
+    },
+    {
+      "termino": "冒险",
+      "explicacion": "令人兴奋、有风险或不寻常的经历。",
+      "ejemplo": "...决定这将是他们的下一次大冒险。"
+    },
+    {
+      "termino": "指南针",
+      "explicacion": "用于指示磁北方向的导航仪器。",
+      "ejemplo": "...马特奥一边查看他的指南针一边说。"
+    },
+    {
+      "termino": "隧道",
+      "explicacion": "穿过障碍物（如山体）的地下通道或挖掘通道。",
+      "ejemplo": "...发现了一个由水流冲刷出的天然隧道。"
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "想都没想",
+      "explicacion": "立即行动，毫不犹豫或不多加思考。",
+      "ejemplo": "他们想都没想，就准备好了装备..."
+    },
+    {
+      "termino": "死胡同",
+      "explicacion": "找不到解决方案或出路的情况；僵局。",
+      "ejemplo": "看起来像个死胡同。"
+    },
+    {
+      "termino": "（惊讶得）说不出话",
+      "explicacion": "因惊讶或惊奇到说不出话来。",
+      "ejemplo": "从另一边出来时，两人都惊讶得说不出话。"
+    },
+    {
+      "termino": "仿佛时间静止了",
+      "explicacion": "多年来没有改变；似乎属于另一个时代。",
+      "ejemplo": "...一个仿佛时间静止了的隐秘天堂。"
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "叙述过去事件",
+      "explicacion": "讲述一系列已经发生的动作或事件，主要使用过去时态。",
+      "ejemplo": "旅程在黎明时分开始。他们把皮卡车开到土路尽头，然后从那里开始步行..."
+    },
+    {
+      "termino": "给出指示或建议",
+      "explicacion": "为执行某个动作提供指导或建议，通常使用祈使句或类似结构。",
+      "ejemplo": "'相信你的平衡感，别往下看'，瓦莱里娅鼓励她的朋友说。"
+    },
+    {
+      "termino": "表达情感和惊叹",
+      "explicacion": "在面对某种情况时，表现出钦佩、惊讶或其他强烈情绪。",
+      "ejemplo": "那是个神奇的地方，一个隐秘的天堂...他们不需要言语来表达他们的惊叹。"
+    }
+  ],
+  "palabras_clave": [
+    "探索",
+    "瀑布",
+    "地图",
+    "传说",
+    "冒险",
+    "装备",
+    "黎明",
+    "皮卡车",
+    "河流",
+    "植被",
+    "指南针",
+    "照片",
+    "吊桥",
+    "平衡感",
+    "隧道",
+    "手电筒",
+    "彩虹",
+    "泻湖",
+    "旅游",
+    "探险"
+  ],
+  "narrativa": "El Secreto de la Cascada Escondida\nValeria y Mateo siempre habían compartido la misma pasión: explorar lugares desconocidos. Un viernes por la noche, mientras revisaban unos mapas antiguos en la biblioteca, encontraron una referencia sobre la \"Cascada de Cristal\". Según la leyenda local, esta cascada solo era visible durante tres días al año, cuando el nivel del río subía lo suficiente. Sin pensarlo dos veces, prepararon sus equipos y decidieron que esa sería su próxima gran aventura.\nEl viaje comenzó al amanecer. Condujeron su camioneta hasta donde terminaba el camino de tierra y, desde allí, continuaron a pie. La vegetación era densa y el aire estaba lleno de humedad. \"Debemos seguir el curso del río hacia el norte\", dijo Mateo mientras consultaba su brújula. Valeria, por su parte, tomaba fotografías de las mariposas exóticas y los árboles gigantes que bloqueaban la luz del sol.\nDespués de caminar por seis horas, el terreno se volvió complicado. Tuvieron que cruzar un puente colgante de madera que crujía con cada paso. A pesar del miedo, ambos mantuvieron la calma. \"Confía en tu equilibrio, no mires hacia abajo\", sugirió Valeria para animar a su amigo. Al cruzar, se dieron cuenta de que el paisaje había cambiado; el suelo ahora estaba cubierto de piedras blancas y el sonido del agua se escuchaba cada vez más fuerte.\nDe repente, el camino desapareció frente a una pared de roca sólida. Parecía un callejón sin salida. Mateo estaba frustrado, pero Valeria notó algo extraño detrás de unas plantas trepadoras. Al mover las hojas, descubrieron un túnel natural tallado por el agua. Entraron con cuidado, usando sus linternas para iluminar las paredes brillantes. Al salir del otro lado, ambos quedaron sin aliento.\nFrente a ellos se encontraba la Cascada de Cristal. El agua caía desde una altura impresionante, creando un arcoíris permanente sobre una laguna de color turquesa. Era un lugar mágico, un paraíso escondido que parecía detenido en el tiempo. El sonido era tan potente que casi no podían escucharse el uno al otro, pero no necesitaban palabras para expresar su asombro.\nPasaron la tarde explorando los alrededores y documentando todo con sus cámaras. Sabían que tenían un tesoro visual en sus manos. Sin embargo, decidieron que no compartirían la ubicación exacta en sus redes sociales. Querían que ese lugar permaneciera puro y protegido del turismo masivo.\nCuando el sol comenzó a ocultarse, iniciaron el regreso. Estaban físicamente exhaustos, pero sus corazones estaban llenos de energía. Habían aprendido que la verdadera aventura no solo consiste en llegar a un destino, sino en tener el valor de buscar lo que otros creen que no existe. Esa noche, bajo las estrellas, ya estaban planeando su siguiente expedición."
+}

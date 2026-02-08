@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "titulo_historia": "Análisis Lingüístico",
+    "autor": "Usuario",
+    "fecha": "2026-02-08"
+  },
+  "titulo": "Análisis Lingüístico",
+  "conectores_logicos": [
+    {
+      "termino": "जबकि",
+      "explicacion": "एक ही समय में होने वाली दो घटनाओं को दर्शाता है; समकालिकता बताता है।",
+      "ejemplo": "एक शुक्रवार की रात, जबकि वे पुस्तकालय में कुछ पुराने नक्शे देख रहे थे..."
+    },
+    {
+      "termino": "हालाँकि",
+      "explicacion": "दो विचारों या स्थितियों के बीच विरोध या अंतर दर्शाता है।",
+      "ejemplo": "वे जानते थे कि उनके हाथों में एक दृश्य खजाना है। हालाँकि, उन्होंने तय किया कि वे सटीक स्थान सोशल मीडिया पर नहीं बताएँगे..."
+    },
+    {
+      "termino": "वहीं दूसरी ओर",
+      "explicacion": "किसी दूसरे व्यक्ति की क्रिया या दृष्टिकोण पेश करने के लिए इस्तेमाल होता है, अक्सर विरोध या अतिरिक्त जानकारी देते हुए।",
+      "ejemplo": "वेलेरिया ने, वहीं दूसरी ओर, अनोखी तितलियों और विशालकाय पेड़ों की तस्वीरें लीं..."
+    },
+    {
+      "termino": "के बावजूद",
+      "explicacion": "एक ऐसी परिस्थिति बताता है जो मुख्य क्रिया को रोक नहीं पाती; विरोध या पार की गई कठिनाई को व्यक्त करता है।",
+      "ejemplo": "डर के बावजूद, दोनों ने शांत रखा।"
+    },
+    {
+      "termino": "अचानक",
+      "explicacion": "घटनाओं के क्रम में अचानक या अप्रत्याशित बदलाव की ओर इशारा करता है।",
+      "ejemplo": "अचानक, रास्ता एक ठोस चट्टान की दीवार के सामने गायब हो गया।"
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "साझा करना",
+      "explicacion": "दूसरों के साथ किसी चीज़ में हिस्सा लेना या उसे मिलकर रखना।",
+      "ejemplo": "वेलेरिया और माटेओ ने हमेशा एक ही जुनून साझा किया था..."
+    },
+    {
+      "termino": "ढूँढ़ निकालना / पा लेना",
+      "explicacion": "किसी ऐसी चीज़ या व्यक्ति को पा लेना जिसकी तलाश थी या जो अचानक सामने आ गई।",
+      "ejemplo": "...उन्हें 'क्रिस्टल झरने' के बारे में एक जानकारी मिली।"
+    },
+    {
+      "termino": "तैयार करना",
+      "explicacion": "",
+      "ejemplo": "बिना दो बार सोचे, उन्होंने अपना सामान तैयार किया..."
+    },
+    {
+      "termino": "पीछे चलना / अनुसरण करना",
+      "explicacion": "किसी चीज़ या व्यक्ति के पीछे जाना या चलना; किसी दिशा या रास्ते को जारी रखना।",
+      "ejemplo": "\"हमें नदी के रास्ते उत्तर की ओर चलते रहना चाहिए\"..."
+    },
+    {
+      "termino": "खोज निकालना",
+      "explicacion": "किसी अज्ञात या छिपी हुई चीज़ को ढूँढ़ लेना या उसके बारे में जान लेना।",
+      "ejemplo": "पत्ते हटाते ही, उन्होंने पानी से बना एक प्राकृतिक सुरंग खोज निकाला..."
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "अनजान",
+      "explicacion": "जिसे नहीं जानते या जो परिचित नहीं है।",
+      "ejemplo": "...अनजान जगहों की खोज करना।"
+    },
+    {
+      "termino": "पुराने",
+      "explicacion": "जो बीते समय से है, बहुत पुराना या किसी और ज़माने का।",
+      "ejemplo": "...जबकि वे कुछ पुराने नक्शे देख रहे थे..."
+    },
+    {
+      "termino": "घनी",
+      "explicacion": "गाढ़ा, सघन, जिसमें बहुत सारे तत्व पास-पास हों।",
+      "ejemplo": "पेड़-पौधे घने थे..."
+    },
+    {
+      "termino": "अनोखी",
+      "explicacion": "विदेशी, दुर्लभ या असामान्य होने के कारण आकर्षक।",
+      "ejemplo": "...अनोखी तितलियों की तस्वीरें..."
+    },
+    {
+      "termino": "शानदार / हैरतअंगेज़",
+      "explicacion": "जो अपने आकार, सुंदरता या तीव्रता के कारण बहुत अधिक प्रशंसा या आश्चर्य पैदा करे।",
+      "ejemplo": "पानी एक शानदार ऊँचाई से गिर रहा था..."
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "जुनून",
+      "explicacion": "बहुत तीव्र भावना, किसी चीज़ के प्रति गहरी रुचि या उत्साह।",
+      "ejemplo": "वेलेरिया और माटेओ ने हमेशा एक ही जुनून साझा किया था..."
+    },
+    {
+      "termino": "किंवदंती",
+      "explicacion": "लोकप्रिय कथा जो असली और काल्पनिक तत्वों को मिलाती है, और पीढ़ी-दर-पीढ़ी सुनाई जाती है।",
+      "ejemplo": "स्थानीय किंवदंती के अनुसार, यह झरना साल में सिर्फ तीन दिन दिखाई देता था..."
+    },
+    {
+      "termino": "साहसिक कारनामा",
+      "explicacion": "रोमांचक, जोखिम भरा या असामान्य अनुभव।",
+      "ejemplo": "...उन्होंने तय किया कि यही उनका अगला बड़ा साहसिक कारनामा होगा।"
+    },
+    {
+      "termino": "कुतुबनुमा",
+      "explicacion": "दिशा बताने वाला यंत्र जो चुंबकीय उत्तर की ओर इशारा करता है।",
+      "ejemplo": "...माटेओ ने कहा जबकि वह अपना कुतुबनुमा देख रहा था।"
+    },
+    {
+      "termino": "सुरंग",
+      "explicacion": "किसी रुकावट, जैसे पहाड़, के आर-पार बना भूमिगत रास्ता या मार्ग।",
+      "ejemplo": "...उन्होंने पानी से बनी एक प्राकृतिक सुरंग खोज निकाली।"
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "बिना एक पल गँवाए",
+      "explicacion": "तुरंत कार्य करना, बिना संदेह किए या बिना ज़्यादा सोचे।",
+      "ejemplo": "बिना एक पल गँवाए, उन्होंने अपना सामान तैयार किया..."
+    },
+    {
+      "termino": "बंद गली",
+      "explicacion": "ऐसी स्थिति जिसमें कोई समाधान या रास्ता नहीं मिल रहा हो; गतिरोध।",
+      "ejemplo": "यह एक बंद गली जैसा लग रहा था।"
+    },
+    {
+      "termino": "साँस रुक गई",
+      "explicacion": "इतना आश्चर्यचकित या मंत्रमुग्ध हो जाना कि बोल न सकें।",
+      "ejemplo": "दूसरी तरफ निकलते ही, दोनों की साँस रुक गई।"
+    },
+    {
+      "termino": "समय में स्थिर",
+      "explicacion": "जो सालों बीतने के बाद भी नहीं बदला; जो किसी और ज़माने का लगे।",
+      "ejemplo": "...एक छिपा हुआ स्वर्ग जो समय में स्थिर लग रहा था।"
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "बीती घटनाएँ सुनाना",
+      "explicacion": "ऐसी घटनाओं या कार्यों के क्रम को बताना जो पहले ही हो चुके हैं, जिसमें ज़्यादातर भूतकाल के क्रिया रूप इस्तेमाल होते हैं।",
+      "ejemplo": "यात्रा सुबह होते ही शुरू हुई। उन्होंने अपनी पिकअप वहाँ तक चलाई जहाँ कच्चा रास्ता खत्म हुआ और वहाँ से पैदल चल पड़े..."
+    },
+    {
+      "termino": "निर्देश या सलाह देना",
+      "explicacion": "",
+      "ejemplo": "\"अपने संतुलन पर भरोसा रखो, नीचे मत देखो\", वेलेरिया ने अपने दोस्त को हिम्मत देने के लिए कहा।"
+    },
+    {
+      "termino": "भावनाएँ और आश्चर्य व्यक्त करना",
+      "explicacion": "किसी स्थिति के सामने प्रशंसा, हैरानी या अन्य तीव्र भावनाएँ दिखाना।",
+      "ejemplo": "यह एक जादुई जगह थी, एक छिपा हुआ स्वर्ग... उन्हें अपना आश्चर्य जताने के लिए शब्दों की ज़रूरत नहीं थी।"
+    }
+  ],
+  "palabras_clave": [
+    "खोज करना",
+    "झरना",
+    "नक्शे",
+    "किंवदंती",
+    "साहसिक कारनामा",
+    "सामान",
+    "सुबह",
+    "पिकअप",
+    "नदी",
+    "पेड़-पौधे",
+    "कुतुबनुमा",
+    "तस्वीरें",
+    "झूलता पुल",
+    "संतुलन",
+    "सुरंग",
+    "टॉर्च",
+    "इंद्रधनुष",
+    "झील",
+    "पर्यटन",
+    "अभियान"
+  ],
+  "narrativa": "El Secreto de la Cascada Escondida\nValeria y Mateo siempre habían compartido la misma pasión: explorar lugares desconocidos. Un viernes por la noche, mientras revisaban unos mapas antiguos en la biblioteca, encontraron una referencia sobre la \"Cascada de Cristal\". Según la leyenda local, esta cascada solo era visible durante tres días al año, cuando el nivel del río subía lo suficiente. Sin pensarlo dos veces, prepararon sus equipos y decidieron que esa sería su próxima gran aventura.\nEl viaje comenzó al amanecer. Condujeron su camioneta hasta donde terminaba el camino de tierra y, desde allí, continuaron a pie. La vegetación era densa y el aire estaba lleno de humedad. \"Debemos seguir el curso del río hacia el norte\", dijo Mateo mientras consultaba su brújula. Valeria, por su parte, tomaba fotografías de las mariposas exóticas y los árboles gigantes que bloqueaban la luz del sol.\nDespués de caminar por seis horas, el terreno se volvió complicado. Tuvieron que cruzar un puente colgante de madera que crujía con cada paso. A pesar del miedo, ambos mantuvieron la calma. \"Confía en tu equilibrio, no mires hacia abajo\", sugirió Valeria para animar a su amigo. Al cruzar, se dieron cuenta de que el paisaje había cambiado; el suelo ahora estaba cubierto de piedras blancas y el sonido del agua se escuchaba cada vez más fuerte.\nDe repente, el camino desapareció frente a una pared de roca sólida. Parecía un callejón sin salida. Mateo estaba frustrado, pero Valeria notó algo extraño detrás de unas plantas trepadoras. Al mover las hojas, descubrieron un túnel natural tallado por el agua. Entraron con cuidado, usando sus linternas para iluminar las paredes brillantes. Al salir del otro lado, ambos quedaron sin aliento.\nFrente a ellos se encontraba la Cascada de Cristal. El agua caía desde una altura impresionante, creando un arcoíris permanente sobre una laguna de color turquesa. Era un lugar mágico, un paraíso escondido que parecía detenido en el tiempo. El sonido era tan potente que casi no podían escucharse el uno al otro, pero no necesitaban palabras para expresar su asombro.\nPasaron la tarde explorando los alrededores y documentando todo con sus cámaras. Sabían que tenían un tesoro visual en sus manos. Sin embargo, decidieron que no compartirían la ubicación exacta en sus redes sociales. Querían que ese lugar permaneciera puro y protegido del turismo masivo.\nCuando el sol comenzó a ocultarse, iniciaron el regreso. Estaban físicamente exhaustos, pero sus corazones estaban llenos de energía. Habían aprendido que la verdadera aventura no solo consiste en llegar a un destino, sino en tener el valor de buscar lo que otros creen que no existe. Esa noche, bajo las estrellas, ya estaban planeando su siguiente expedición."
+}

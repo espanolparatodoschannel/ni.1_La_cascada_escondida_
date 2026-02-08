@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "titulo_historia": "Лингвистический анализ",
+    "autor": "Usuario",
+    "fecha": "2026-02-08"
+  },
+  "titulo": "Лингвистический анализ",
+  "conectores_logicos": [
+    {
+      "termino": "пока",
+      "explicacion": "Указывает на одновременность; два действия, происходящие в одно и то же время.",
+      "ejemplo": "Одним вечером в пятницу, пока они изучали старые карты в библиотеке..."
+    },
+    {
+      "termino": "однако",
+      "explicacion": "Выражает контраст или противопоставление между двумя идеями или ситуациями.",
+      "ejemplo": "Они знали, что у них в руках визуальное сокровище. Однако они решили не делиться точным местоположением..."
+    },
+    {
+      "termino": "со своей стороны",
+      "explicacion": "Используется, чтобы представить действие или точку зрения другого человека, часто для контраста или добавления информации.",
+      "ejemplo": "Валерия, со своей стороны, фотографировала экзотических бабочек..."
+    },
+    {
+      "termino": "несмотря на",
+      "explicacion": "Вводит обстоятельство, которое не мешает произойти основному действию; выражает контраст или преодолённую трудность.",
+      "ejemplo": "Несмотря на страх, оба сохраняли спокойствие."
+    },
+    {
+      "termino": "вдруг",
+      "explicacion": "Указывает на резкое или неожиданное изменение в последовательности событий.",
+      "ejemplo": "Вдруг тропа исчезла перед сплошной каменной стеной."
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "разделять",
+      "explicacion": "Иметь что-то общее с другими, участвовать вместе.",
+      "ejemplo": "Валерия и Матео всегда разделяли одну и ту же страсть..."
+    },
+    {
+      "termino": "находить",
+      "explicacion": "Обнаруживать что-то или кого-то, что искали, или что появилось неожиданно.",
+      "ejemplo": "...они нашли упоминание о 'Хрустальном водопаде'."
+    },
+    {
+      "termino": "готовить",
+      "explicacion": "Организовывать или подготавливать что-то заранее для какой-либо цели.",
+      "ejemplo": "Не раздумывая, они приготовили своё снаряжение..."
+    },
+    {
+      "termino": "следовать",
+      "explicacion": "Идти или двигаться за чем-то или кем-то; продолжать движение в определённом направлении.",
+      "ejemplo": "\"Мы должны следовать течению реки на север\"..."
+    },
+    {
+      "termino": "обнаруживать",
+      "explicacion": "Находить, открывать или узнавать что-то неизвестное или скрытое.",
+      "ejemplo": "Раздвинув листья, они обнаружили естественный туннель..."
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "неизвестные",
+      "explicacion": "Такой, который не знают или с которым не знакомы.",
+      "ejemplo": "...исследовать неизвестные места."
+    },
+    {
+      "termino": "старые",
+      "explicacion": "Принадлежащий прошлому, очень старый или из другой эпохи.",
+      "ejemplo": "...пока они изучали старые карты..."
+    },
+    {
+      "termino": "густая",
+      "explicacion": "Плотная, с множеством элементов, расположенных близко друг к другу.",
+      "ejemplo": "Растительность была густой..."
+    },
+    {
+      "termino": "экзотические",
+      "explicacion": "Иностранный, редкий или привлекающий внимание своей необычностью.",
+      "ejemplo": "...фотографии экзотических бабочек..."
+    },
+    {
+      "termino": "впечатляющая",
+      "explicacion": "Вызывающий большое восхищение или изумление своим размером, красотой или интенсивностью.",
+      "ejemplo": "Вода падала с впечатляющей высоты..."
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "страсть",
+      "explicacion": "Очень сильное чувство, сильная склонность или энтузиазм по отношению к чему-либо.",
+      "ejemplo": "Валерия и Матео всегда разделяли одну и ту же страсть..."
+    },
+    {
+      "termino": "легенда",
+      "explicacion": "Народное повествование, смешивающее реальные и фантастические элементы, передаваемое из поколения в поколение.",
+      "ejemplo": "Согласно местной легенде, этот водопад был виден только три дня в году..."
+    },
+    {
+      "termino": "приключение",
+      "explicacion": "Волнующий, рискованный или необычный опыт.",
+      "ejemplo": "...решили, что это будет их следующее большое приключение."
+    },
+    {
+      "termino": "компас",
+      "explicacion": "Инструмент для ориентации, указывающий на магнитный север.",
+      "ejemplo": "...сказал Матео, сверяясь со своим компасом."
+    },
+    {
+      "termino": "тоннель",
+      "explicacion": "Подземный или прорытый проход через препятствие, например, гору.",
+      "ejemplo": "...они обнаружили естественный тоннель, выточенный водой."
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "не раздумывая",
+      "explicacion": "Действовать немедленно, без колебаний или долгих размышлений.",
+      "ejemplo": "Не раздумывая, они приготовили своё снаряжение..."
+    },
+    {
+      "termino": "тупик",
+      "explicacion": "Ситуация, в которой не находится решения или выхода; безвыходное положение.",
+      "ejemplo": "Казалось, это тупик."
+    },
+    {
+      "termino": "затаили дыхание",
+      "explicacion": "Быть настолько поражённым или восхищённым, что не можешь говорить.",
+      "ejemplo": "Выйдя с другой стороны, оба затаили дыхание."
+    },
+    {
+      "termino": "застывший во времени",
+      "explicacion": "Такой, который не изменился с течением лет; кажется, что он принадлежит другой эпохе.",
+      "ejemplo": "...скрытый рай, который казался застывшим во времени."
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "Рассказывать о прошлых событиях",
+      "explicacion": "Излагать последовательность действий или событий, которые уже произошли, используя в основном прошедшее время.",
+      "ejemplo": "Путешествие началось на рассвете. Они доехали на своём пикапе до конца грунтовой дороги и оттуда продолжили пешком..."
+    },
+    {
+      "termino": "Давать инструкции или советы",
+      "explicacion": "Предлагать указания или рекомендации для выполнения действия, часто используя повелительное наклонение или похожие конструкции.",
+      "ejemplo": "\"Доверься своему равновесию, не смотри вниз\", — предложила Валерия, чтобы подбодрить друга."
+    },
+    {
+      "termino": "Выражать эмоции и изумление",
+      "explicacion": "Проявлять чувства восхищения, удивления или других сильных эмоций в определённой ситуации.",
+      "ejemplo": "Это было волшебное место, скрытый рай... им не нужны были слова, чтобы выразить своё изумление."
+    }
+  ],
+  "palabras_clave": [
+    "исследовать",
+    "водопад",
+    "карты",
+    "легенда",
+    "приключение",
+    "снаряжение",
+    "рассвет",
+    "пикап",
+    "река",
+    "растительность",
+    "компас",
+    "фотографии",
+    "подвесной мост",
+    "равновесие",
+    "тоннель",
+    "фонарики",
+    "радуга",
+    "лагуна",
+    "туризм",
+    "экспедиция"
+  ],
+  "narrativa": "El Secreto de la Cascada Escondida\nValeria y Mateo siempre habían compartido la misma pasión: explorar lugares desconocidos. Un viernes por la noche, mientras revisaban unos mapas antiguos en la biblioteca, encontraron una referencia sobre la \"Cascada de Cristal\". Según la leyenda local, esta cascada solo era visible durante tres días al año, cuando el nivel del río subía lo suficiente. Sin pensarlo dos veces, prepararon sus equipos y decidieron que esa sería su próxima gran aventura.\nEl viaje comenzó al amanecer. Condujeron su camioneta hasta donde terminaba el camino de tierra y, desde allí, continuaron a pie. La vegetación era densa y el aire estaba lleno de humedad. \"Debemos seguir el curso del río hacia el norte\", dijo Mateo mientras consultaba su brújula. Valeria, por su parte, tomaba fotografías de las mariposas exóticas y los árboles gigantes que bloqueaban la luz del sol.\nDespués de caminar por seis horas, el terreno se volvió complicado. Tuvieron que cruzar un puente colgante de madera que crujía con cada paso. A pesar del miedo, ambos mantuvieron la calma. \"Confía en tu equilibrio, no mires hacia abajo\", sugirió Valeria para animar a su amigo. Al cruzar, se dieron cuenta de que el paisaje había cambiado; el suelo ahora estaba cubierto de piedras blancas y el sonido del agua se escuchaba cada vez más fuerte.\nDe repente, el camino desapareció frente a una pared de roca sólida. Parecía un callejón sin salida. Mateo estaba frustrado, pero Valeria notó algo extraño detrás de unas plantas trepadoras. Al mover las hojas, descubrieron un túnel natural tallado por el agua. Entraron con cuidado, usando sus linternas para iluminar las paredes brillantes. Al salir del otro lado, ambos quedaron sin aliento.\nFrente a ellos se encontraba la Cascada de Cristal. El agua caía desde una altura impresionante, creando un arcoíris permanente sobre una laguna de color turquesa. Era un lugar mágico, un paraíso escondido que parecía detenido en el tiempo. El sonido era tan potente que casi no podían escucharse el uno al otro, pero no necesitaban palabras para expresar su asombro.\nPasaron la tarde explorando los alrededores y documentando todo con sus cámaras. Sabían que tenían un tesoro visual en sus manos. Sin embargo, decidieron que no compartirían la ubicación exacta en sus redes sociales. Querían que ese lugar permaneciera puro y protegido del turismo masivo.\nCuando el sol comenzó a ocultarse, iniciaron el regreso. Estaban físicamente exhaustos, pero sus corazones estaban llenos de energía. Habían aprendido que la verdadera aventura no solo consiste en llegar a un destino, sino en tener el valor de buscar lo que otros creen que no existe. Esa noche, bajo las estrellas, ya estaban planeando su siguiente expedición."
+}

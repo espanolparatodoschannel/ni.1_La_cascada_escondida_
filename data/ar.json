@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "titulo_historia": "تحليل لغوي",
+    "autor": "Usuario",
+    "fecha": "2026-02-08"
+  },
+  "titulo": "تحليل لغوي",
+  "conectores_logicos": [
+    {
+      "termino": "بينما",
+      "explicacion": "يدل على التزامن؛ حدوث فعلين في نفس الوقت.",
+      "ejemplo": "في ليلة جمعة، بينما كانا يفحصان خرائط قديمة في المكتبة..."
+    },
+    {
+      "termino": "مع ذلك",
+      "explicacion": "يعبر عن تناقض أو معارضة بين فكرتين أو حالتين.",
+      "ejemplo": "كانا يعلمان أنهما يملكان كنزًا بصريًا بين أيديهما. مع ذلك، قررا أنهما لن يشاركا الموقع..."
+    },
+    {
+      "termino": "أما هي / أما هو",
+      "explicacion": "يُستخدم لتقديم فعل أو وجهة نظر شخص آخر، غالبًا لعرض تباين أو إضافة معلومات.",
+      "ejemplo": "أما فاليريا، فكانت تلتقط صورًا للفراشات الغريبة..."
+    },
+    {
+      "termino": "رغم",
+      "explicacion": "يقدم ظرفًا لا يمنع حدوث الفعل الرئيسي؛ يعبر عن تناقض أو صعوبة تم تخطيها.",
+      "ejemplo": "رغم الخوف، حافظ كلاهما على هدوئه."
+    },
+    {
+      "termino": "فجأة",
+      "explicacion": "يشير إلى تغيير مفاجئ أو غير متوقع في تسلسل الأحداث.",
+      "ejemplo": "فجأة، اختفى الطريق أمام جدار صخري صلب."
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "يشارك",
+      "explicacion": "أن يكون لديه شيء مشترك مع الآخرين.",
+      "ejemplo": "كانت فاليريا وماتيو دائمًا يشاركان نفس الشغف..."
+    },
+    {
+      "termino": "يجد",
+      "explicacion": "العثور على شيء أو شخص يتم البحث عنه أو يظهر بشكل غير متوقع.",
+      "ejemplo": "...وجدا إشارة عن 'شلال الكريستال'."
+    },
+    {
+      "termino": "يجهز",
+      "explicacion": "تنظيم أو ترتيب شيء مسبقًا لغرض ما.",
+      "ejemplo": "بدون تردد، جهزا معداتهما..."
+    },
+    {
+      "termino": "يتبع",
+      "explicacion": "السير أو التحرك خلف شيء أو شخص؛ مواصلة اتجاه أو مسار.",
+      "ejemplo": "\"لازم نتبع مجرى النهر نحو الشمال\"..."
+    },
+    {
+      "termino": "يكتشف",
+      "explicacion": "العثور على أو الوصول لمعرفة شيء كان مجهولاً أو مخفيًا.",
+      "ejemplo": "عند تحريك الأوراق، اكتشفا نفقًا طبيعيًا..."
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "مجهولة",
+      "explicacion": "ما لا يُعرف أو ليس مألوفًا.",
+      "ejemplo": "...استكشاف أماكن مجهولة."
+    },
+    {
+      "termino": "قديمة",
+      "explicacion": "ما يعود إلى زمن مضى، عتيق أو من عصر آخر.",
+      "ejemplo": "...بينما كانا يفحصان خرائط قديمة..."
+    },
+    {
+      "termino": "كثيفة",
+      "explicacion": "غزيرة، مكتظة، بها العديد من العناصر متقاربة جدًا.",
+      "ejemplo": "كانت النباتات كثيفة..."
+    },
+    {
+      "termino": "غريبة",
+      "explicacion": "أجنبية، نادرة أو لافتة لكونها غير شائعة.",
+      "ejemplo": "...صور للفراشات الغريبة..."
+    },
+    {
+      "termino": "مهيب",
+      "explicacion": "ما يسبب إعجابًا أو ذهولًا كبيرًا بسبب حجمه أو جماله أو شدته.",
+      "ejemplo": "كانت المياه تسقط من ارتفاع مهيب..."
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "شغف",
+      "explicacion": "شعور شديد للغاية، ميل قوي أو حماس تجاه شيء.",
+      "ejemplo": "كانت فاليريا وماتيو دائمًا يشاركان نفس الشغف..."
+    },
+    {
+      "termino": "أسطورة",
+      "explicacion": "رواية شعبية تخلط عناصر حقيقية وخيالية، تنتقل من جيل إلى جيل.",
+      "ejemplo": "حسب الأسطورة المحلية، كان هذا الشلال يظهر فقط خلال ثلاثة أيام..."
+    },
+    {
+      "termino": "مغامرة",
+      "explicacion": "تجربة مثيرة، محفوفة بالمخاطر أو غير عادية.",
+      "ejemplo": "...قررا أن هذه ستكون مغامرتهما الكبيرة القادمة."
+    },
+    {
+      "termino": "بوصلة",
+      "explicacion": "أداة للتوجيه تشير إلى الشمال المغناطيسي.",
+      "ejemplo": "...قال ماتيو وهو يستشير بوصلته."
+    },
+    {
+      "termino": "نفق",
+      "explicacion": "ممر تحت الأرض أو محفور عبر عائق، مثل جبل.",
+      "ejemplo": "...اكتشفا نفقًا طبيعيًا منحوتًا بالمياه."
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "بدون ما يفكر مرتين",
+      "explicacion": "التصرف فورًا، دون تردد أو تفكير طويل.",
+      "ejemplo": "بدون ما يفكر مرتين، جهزا معداتهما..."
+    },
+    {
+      "termino": "طريق مسدود",
+      "explicacion": "موقف لا يُجدى فيه حل أو مخرج؛ طريق لا نهاية له.",
+      "ejemplo": "بدت كأنها طريق مسدود."
+    },
+    {
+      "termino": "انقطع نفسهم",
+      "explicacion": "أن يذهلوا أو ينبهروا لدرجة عدم القدرة على الكلام.",
+      "ejemplo": "عند الخروج من الجهة الأخرى، انقطع نفس كلاهما."
+    },
+    {
+      "termino": "متوقف في الزمن",
+      "explicacion": "ما لم يتغير مع مرور السنين؛ ما يبدو وكأنه ينتمي لعصر آخر.",
+      "ejemplo": "...جنة مخبأة بدت وكأنها متوقفة في الزمن."
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "سرد أحداث ماضية",
+      "explicacion": "رواية سلسلة من الأفعال أو الأحداث التي وقعت بالفعل، باستخدام الأزمنة الماضية بشكل رئيسي.",
+      "ejemplo": "بدأت الرحلة عند الفجر. قادا سيارتهما البيك أب حتى حيث انتهى الطريق الترابي..."
+    },
+    {
+      "termino": "إعطاء تعليمات أو نصائح",
+      "explicacion": "تقديم توجيهات أو اقتراحات لتنفيذ فعل، غالبًا باستخدام صيغة الأمر أو تراكيب مشابهة.",
+      "ejemplo": "\"ثق في توازنك، ما تنظرش تحت\"، اقترحت فاليريا لتشجيع صديقها."
+    },
+    {
+      "termino": "التعبير عن المشاعر والذهول",
+      "explicacion": "إظهار مشاعر الإعجاب، الدهشة أو مشاعر أخرى قوية تجاه موقف.",
+      "ejemplo": "كان مكانًا سحريًا، جنة مخبأة... ما كانش محتاجين كلام يعبروا عن ذهولهم."
+    }
+  ],
+  "palabras_clave": [
+    "يستكشف",
+    "شلال",
+    "خرائط",
+    "أسطورة",
+    "مغامرة",
+    "معدات",
+    "فجر",
+    "بيك أب",
+    "نهر",
+    "نباتات",
+    "بوصلة",
+    "صور",
+    "جسر معلق",
+    "توازن",
+    "نفق",
+    "كشافات",
+    "قوس قزح",
+    "بحيرة",
+    "سياحة",
+    "رحلة استكشافية"
+  ],
+  "narrativa": "El Secreto de la Cascada Escondida\nValeria y Mateo siempre habían compartido la misma pasión: explorar lugares desconocidos. Un viernes por la noche, mientras revisaban unos mapas antiguos en la biblioteca, encontraron una referencia sobre la \"Cascada de Cristal\". Según la leyenda local, esta cascada solo era visible durante tres días al año, cuando el nivel del río subía lo suficiente. Sin pensarlo dos veces, prepararon sus equipos y decidieron que esa sería su próxima gran aventura.\nEl viaje comenzó al amanecer. Condujeron su camioneta hasta donde terminaba el camino de tierra y, desde allí, continuaron a pie. La vegetación era densa y el aire estaba lleno de humedad. \"Debemos seguir el curso del río hacia el norte\", dijo Mateo mientras consultaba su brújula. Valeria, por su parte, tomaba fotografías de las mariposas exóticas y los árboles gigantes que bloqueaban la luz del sol.\nDespués de caminar por seis horas, el terreno se volvió complicado. Tuvieron que cruzar un puente colgante de madera que crujía con cada paso. A pesar del miedo, ambos mantuvieron la calma. \"Confía en tu equilibrio, no mires hacia abajo\", sugirió Valeria para animar a su amigo. Al cruzar, se dieron cuenta de que el paisaje había cambiado; el suelo ahora estaba cubierto de piedras blancas y el sonido del agua se escuchaba cada vez más fuerte.\nDe repente, el camino desapareció frente a una pared de roca sólida. Parecía un callejón sin salida. Mateo estaba frustrado, pero Valeria notó algo extraño detrás de unas plantas trepadoras. Al mover las hojas, descubrieron un túnel natural tallado por el agua. Entraron con cuidado, usando sus linternas para iluminar las paredes brillantes. Al salir del otro lado, ambos quedaron sin aliento.\nFrente a ellos se encontraba la Cascada de Cristal. El agua caía desde una altura impresionante, creando un arcoíris permanente sobre una laguna de color turquesa. Era un lugar mágico, un paraíso escondido que parecía detenido en el tiempo. El sonido era tan potente que casi no podían escucharse el uno al otro, pero no necesitaban palabras para expresar su asombro.\nPasaron la tarde explorando los alrededores y documentando todo con sus cámaras. Sabían que tenían un tesoro visual en sus manos. Sin embargo, decidieron que no compartirían la ubicación exacta en sus redes sociales. Querían que ese lugar permaneciera puro y protegido del turismo masivo.\nCuando el sol comenzó a ocultarse, iniciaron el regreso. Estaban físicamente exhaustos, pero sus corazones estaban llenos de energía. Habían aprendido que la verdadera aventura no solo consiste en llegar a un destino, sino en tener el valor de buscar lo que otros creen que no existe. Esa noche, bajo las estrellas, ya estaban planeando su siguiente expedición."
+}

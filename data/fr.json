@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "titulo_historia": "Analyse Linguistique",
+    "autor": "Usuario",
+    "fecha": "2026-02-08"
+  },
+  "titulo": "Analyse Linguistique",
+  "conectores_logicos": [
+    {
+      "termino": "pendant que",
+      "explicacion": "Indique la simultanéité ; deux actions qui se produisent en même temps.",
+      "ejemplo": "Un vendredi soir, pendant qu'ils examinaient de vieilles cartes à la bibliothèque..."
+    },
+    {
+      "termino": "cependant",
+      "explicacion": "Exprime un contraste ou une opposition entre deux idées ou situations.",
+      "ejemplo": "Ils savaient qu'ils avaient un trésor visuel entre les mains. Cependant, ils ont décidé de ne pas partager l'emplacement exact..."
+    },
+    {
+      "termino": "de son côté",
+      "explicacion": "Utilisé pour introduire l'action ou le point de vue d'une autre personne, souvent en contraste ou en ajoutant une information.",
+      "ejemplo": "Valeria, de son côté, prenait des photos des papillons exotiques..."
+    },
+    {
+      "termino": "malgré",
+      "explicacion": "Introduit une circonstance qui n'empêche pas l'action principale de se produire ; exprime un contraste ou une difficulté surmontée.",
+      "ejemplo": "Malgré la peur, ils sont tous les deux restés calmes."
+    },
+    {
+      "termino": "soudain",
+      "explicacion": "Signale un changement brusque ou inattendu dans la séquence des événements.",
+      "ejemplo": "Soudain, le chemin a disparu devant un mur de roche solide."
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "partager",
+      "explicacion": "Participer ou avoir quelque chose en commun avec d'autres.",
+      "ejemplo": "Valeria et Mateo avaient toujours partagé la même passion..."
+    },
+    {
+      "termino": "trouver",
+      "explicacion": "Tomber sur quelque chose ou quelqu'un que l'on cherche ou qui apparaît de manière inattendue.",
+      "ejemplo": "...ils ont trouvé une référence à la 'Cascade de Cristal'."
+    },
+    {
+      "termino": "préparer",
+      "explicacion": "Organiser ou disposer quelque chose à l'avance pour un but.",
+      "ejemplo": "Sans hésiter une seconde, ils ont préparé leur équipement..."
+    },
+    {
+      "termino": "suivre",
+      "explicacion": "Aller ou se déplacer derrière quelque chose ou quelqu'un ; continuer dans une direction ou un cours.",
+      "ejemplo": "\"Il faut suivre le cours de la rivière vers le nord\"..."
+    },
+    {
+      "termino": "découvrir",
+      "explicacion": "Trouver, tomber sur ou arriver à savoir quelque chose qui était inconnu ou caché.",
+      "ejemplo": "En écartant les feuilles, ils ont découvert un tunnel naturel creusé par l'eau..."
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "inconnus",
+      "explicacion": "Que l'on ne connaît pas ou qui n'est pas familier.",
+      "ejemplo": "...explorer des lieux inconnus."
+    },
+    {
+      "termino": "anciens",
+      "explicacion": "Qui appartient à un temps passé, très vieux ou d'une autre époque.",
+      "ejemplo": "...pendant qu'ils examinaient de vieilles cartes..."
+    },
+    {
+      "termino": "dense",
+      "explicacion": "Épais, compact, avec beaucoup d'éléments très serrés.",
+      "ejemplo": "La végétation était dense..."
+    },
+    {
+      "termino": "exotiques",
+      "explicacion": "Étranger, rare ou remarquable parce que peu commun.",
+      "ejemplo": "...des photos des papillons exotiques..."
+    },
+    {
+      "termino": "impressionnante",
+      "explicacion": "Qui provoque une grande admiration ou étonnement par sa taille, sa beauté ou son intensité.",
+      "ejemplo": "L'eau tombait d'une hauteur impressionnante..."
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "passion",
+      "explicacion": "Sentiment très intense, forte inclination ou enthousiasme pour quelque chose.",
+      "ejemplo": "Valeria et Mateo avaient toujours partagé la même passion..."
+    },
+    {
+      "termino": "légende",
+      "explicacion": "Récit populaire qui mêle des éléments réels et fantastiques, transmis de génération en génération.",
+      "ejemplo": "Selon la légende locale, cette cascade n'était visible que trois jours par an..."
+    },
+    {
+      "termino": "aventure",
+      "explicacion": "Expérience excitante, risquée ou inhabituelle.",
+      "ejemplo": "...ils ont décidé que ce serait leur prochaine grande aventure."
+    },
+    {
+      "termino": "boussole",
+      "explicacion": "Instrument pour s'orienter qui indique le nord magnétique.",
+      "ejemplo": "...a dit Mateo en consultant sa boussole."
+    },
+    {
+      "termino": "tunnel",
+      "explicacion": "Passage souterrain ou creusé à travers un obstacle, comme une montagne.",
+      "ejemplo": "...ils ont découvert un tunnel naturel creusé par l'eau."
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "sans hésiter une seconde",
+      "explicacion": "Agir immédiatement, sans douter ou sans réfléchir beaucoup.",
+      "ejemplo": "Sans hésiter une seconde, ils ont préparé leur équipement..."
+    },
+    {
+      "termino": "impasse",
+      "explicacion": "Situation dans laquelle on ne trouve pas de solution ou de sortie ; point mort.",
+      "ejemplo": "Cela semblait être une impasse."
+    },
+    {
+      "termino": "ils en sont restés sans voix",
+      "explicacion": "Être tellement étonné ou émerveillé qu'on ne peut plus parler.",
+      "ejemplo": "En sortant de l'autre côté, ils en sont restés tous les deux sans voix."
+    },
+    {
+      "termino": "figé dans le temps",
+      "explicacion": "Qui n'a pas changé avec le passage des années ; qui semble appartenir à une autre époque.",
+      "ejemplo": "...un paradis caché qui semblait figé dans le temps."
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "Raconter des événements passés",
+      "explicacion": "Relater une séquence d'actions ou d'événements qui se sont déjà produits, en utilisant principalement des temps verbaux du passé.",
+      "ejemplo": "Le voyage a commencé à l'aube. Ils ont conduit leur camionnette jusqu'à la fin du chemin de terre et, de là, ont continué à pied..."
+    },
+    {
+      "termino": "Donner des instructions ou des conseils",
+      "explicacion": "Offrir des directives ou des suggestions pour réaliser une action, souvent en utilisant l'impératif ou des structures similaires.",
+      "ejemplo": "\"Fais confiance à ton équilibre, ne regarde pas en bas\", a suggéré Valeria pour encourager son ami."
+    },
+    {
+      "termino": "Exprimer des émotions et de l'émerveillement",
+      "explicacion": "Manifester des sentiments d'admiration, de surprise ou d'autres émotions intenses face à une situation.",
+      "ejemplo": "C'était un endroit magique, un paradis caché... ils n'avaient pas besoin de mots pour exprimer leur émerveillement."
+    }
+  ],
+  "palabras_clave": [
+    "explorer",
+    "cascade",
+    "cartes",
+    "légende",
+    "aventure",
+    "équipement",
+    "aube",
+    "camionnette",
+    "rivière",
+    "végétation",
+    "boussole",
+    "photos",
+    "pont suspendu",
+    "équilibre",
+    "tunnel",
+    "lampes de poche",
+    "arc-en-ciel",
+    "lagune",
+    "tourisme",
+    "expédition"
+  ],
+  "narrativa": "El Secreto de la Cascada Escondida\nValeria y Mateo siempre habían compartido la misma pasión: explorar lugares desconocidos. Un viernes por la noche, mientras revisaban unos mapas antiguos en la biblioteca, encontraron una referencia sobre la \"Cascada de Cristal\". Según la leyenda local, esta cascada solo era visible durante tres días al año, cuando el nivel del río subía lo suficiente. Sin pensarlo dos veces, prepararon sus equipos y decidieron que esa sería su próxima gran aventura.\nEl viaje comenzó al amanecer. Condujeron su camioneta hasta donde terminaba el camino de tierra y, desde allí, continuaron a pie. La vegetación era densa y el aire estaba lleno de humedad. \"Debemos seguir el curso del río hacia el norte\", dijo Mateo mientras consultaba su brújula. Valeria, por su parte, tomaba fotografías de las mariposas exóticas y los árboles gigantes que bloqueaban la luz del sol.\nDespués de caminar por seis horas, el terreno se volvió complicado. Tuvieron que cruzar un puente colgante de madera que crujía con cada paso. A pesar del miedo, ambos mantuvieron la calma. \"Confía en tu equilibrio, no mires hacia abajo\", sugirió Valeria para animar a su amigo. Al cruzar, se dieron cuenta de que el paisaje había cambiado; el suelo ahora estaba cubierto de piedras blancas y el sonido del agua se escuchaba cada vez más fuerte.\nDe repente, el camino desapareció frente a una pared de roca sólida. Parecía un callejón sin salida. Mateo estaba frustrado, pero Valeria notó algo extraño detrás de unas plantas trepadoras. Al mover las hojas, descubrieron un túnel natural tallado por el agua. Entraron con cuidado, usando sus linternas para iluminar las paredes brillantes. Al salir del otro lado, ambos quedaron sin aliento.\nFrente a ellos se encontraba la Cascada de Cristal. El agua caía desde una altura impresionante, creando un arcoíris permanente sobre una laguna de color turquesa. Era un lugar mágico, un paraíso escondido que parecía detenido en el tiempo. El sonido era tan potente que casi no podían escucharse el uno al otro, pero no necesitaban palabras para expresar su asombro.\nPasaron la tarde explorando los alrededores y documentando todo con sus cámaras. Sabían que tenían un tesoro visual en sus manos. Sin embargo, decidieron que no compartirían la ubicación exacta en sus redes sociales. Querían que ese lugar permaneciera puro y protegido del turismo masivo.\nCuando el sol comenzó a ocultarse, iniciaron el regreso. Estaban físicamente exhaustos, pero sus corazones estaban llenos de energía. Habían aprendido que la verdadera aventura no solo consiste en llegar a un destino, sino en tener el valor de buscar lo que otros creen que no existe. Esa noche, bajo las estrellas, ya estaban planeando su siguiente expedición."
+}
