@@ -2,177 +2,172 @@
   "meta": {
     "titulo_historia": "言語分析",
     "autor": "Usuario",
-    "fecha": "2026-02-08"
+    "fecha": "2026-02-09"
   },
   "titulo": "言語分析",
   "conectores_logicos": [
     {
-      "termino": "ながら",
-      "explicacion": "同時性を示す。二つの動作が同時に起こっていることを表す。",
-      "ejemplo": "ある金曜日の夜、図書館で古い地図を調べながら…"
+      "termino": "しかし",
+      "explicacion": "対比または逆接の接続詞。前に述べられた内容に反対したり、制限を加えたりする考えを導入します。",
+      "ejemplo": "「彼らは手に視覚的な宝物を持っていることを知っていた。しかし、正確な場所は共有しないと決めた…」"
     },
     {
-      "termino": "しかし",
-      "explicacion": "二つの考えや状況の対比や反対を表す。",
-      "ejemplo": "彼らは手に視覚的な宝物を持っていると知っていた。しかし、正確な場所は共有しないと決めた…"
+      "termino": "～にもかかわらず",
+      "explicacion": "障害や困難を乗り越えることを示す前置詞句。不利な状況に反して何かが起こったり行われたりすることを表します。",
+      "ejemplo": "「恐怖にもかかわらず、二人は冷静さを保った。」"
     },
     {
       "termino": "一方で",
-      "explicacion": "別の人の行動や視点を紹介するために使われる。対比したり情報を追加したりする。",
-      "ejemplo": "バレリアは、一方で、珍しい蝶や太陽の光を遮る巨大な木々の写真を撮っていた。"
-    },
-    {
-      "termino": "にもかかわらず",
-      "explicacion": "主な動作が起こるのを妨げない状況を導入する。対比や克服された困難を表す。",
-      "ejemplo": "恐怖にもかかわらず、二人は冷静さを保った。"
+      "explicacion": "前に言及された人や物に対する、別の人や物の行動や特徴を対比させたり区別したりするために使われる表現。",
+      "ejemplo": "「マテオはコンパスを確認していた。一方で、バレリアは写真を撮っていた…」"
     },
     {
       "termino": "突然",
-      "explicacion": "出来事の流れにおける急な、または予期せぬ変化を示す。",
-      "ejemplo": "突然、道は頑丈な岩壁の前で途絶えた。"
+      "explicacion": "何かが予期せず、突然、または驚くべき方法で起こることを示す副詞句。",
+      "ejemplo": "「突然、道は固い岩壁の前で消えていた。」"
+    },
+    {
+      "termino": "～すると",
+      "explicacion": "ある行動が別の行動と同時に、または直後に起こることを示す時間的構造。",
+      "ejemplo": "「渡ると、彼らは景色が変わったことに気づいた…」"
     }
   ],
   "verbos": [
     {
       "termino": "共有する",
-      "explicacion": "他の人と何かを一緒に持つ、または共通して持つこと。",
-      "ejemplo": "バレリアとマテオはいつも同じ情熱を共有していた…"
+      "explicacion": "他動詞。他の人と何かを共通に持つこと、またはそれに参加すること。",
+      "ejemplo": "「バレリアとマテオはいつも同じ情熱を共有していた…」"
     },
     {
       "termino": "見つける",
-      "explicacion": "探しているもの、または予期せず現れたものや人に出会うこと。",
-      "ejemplo": "…『クリスタルの滝』についての言及を見つけた。"
+      "explicacion": "他動詞。探しているものや人、または予期せず現れるものを見つけること。",
+      "ejemplo": "「…彼らは『クリスタルの滝』についての言及を見つけた。」"
     },
     {
-      "termino": "準備する",
-      "explicacion": "目的のために前もって何かを整えたり、用意したりすること。",
-      "ejemplo": "二度考えずに、彼らは装備を準備した…"
-    },
-    {
-      "termino": "たどる",
-      "explicacion": "何かや誰かの後を行く、または進む。方向や経路を続けること。",
-      "ejemplo": "「川の流れを北へたどらなければならない」…"
+      "termino": "続ける",
+      "explicacion": "自動詞。何かを中断せずにやり続けること、または同じ状態であり続けること。",
+      "ejemplo": "「…そこから、彼らは徒歩で続けた。」"
     },
     {
       "termino": "発見する",
-      "explicacion": "知られていなかった、または隠されていたものを見つけたり、知ったりすること。",
-      "ejemplo": "葉をどかすと、水によって削られた自然のトンネルを発見した…"
+      "explicacion": "他動詞。隠されていたもの、未知のものを初めて見つけたり、見たりすること。",
+      "ejemplo": "「…彼らは水によって削られた自然のトンネルを発見した。」"
+    },
+    {
+      "termino": "表す",
+      "explicacion": "他動詞。言葉、ジェスチャー、行動で感じていることや考えていることを表明し、知らせること。",
+      "ejemplo": "「…驚きを表すのに言葉は必要なかった。」"
     }
   ],
   "adjetivos": [
     {
       "termino": "未知の",
-      "explicacion": "知られていない、またはなじみのないもの。",
-      "ejemplo": "…未知の場所を探検すること。"
+      "explicacion": "形容詞。知られていない、または馴染みのないもの。",
+      "ejemplo": "「…未知の場所を探検すること。」"
     },
     {
       "termino": "古い",
-      "explicacion": "過去の時代に属する、非常に古い、または別の時代のもの。",
-      "ejemplo": "…古い地図を調べながら…"
+      "explicacion": "形容詞。ずっと昔から存在している、または作られたもの。",
+      "ejemplo": "「…古い地図を調べている間…」"
     },
     {
       "termino": "生い茂った",
-      "explicacion": "厚い、密集した、多くの要素が互いに近接している状態。",
-      "ejemplo": "植生は生い茂っていた…"
+      "explicacion": "形容詞。植物に適用され、非常に密集している、濃い、または込み合っていることを意味します。",
+      "ejemplo": "「植物は生い茂っていた…」"
     },
     {
-      "termino": "珍しい",
-      "explicacion": "外国の、珍しい、または一般的でないために目を引くもの。",
-      "ejemplo": "…珍しい蝶の写真…"
+      "termino": "エキゾチックな",
+      "explicacion": "形容詞。遠い国から来ているため、外国の、珍しい、または目を引くもの。",
+      "ejemplo": "「…エキゾチックな蝶の写真を撮っていた…」"
     },
     {
-      "termino": "圧倒的な",
-      "explicacion": "その大きさ、美しさ、または強さによって大きな感嘆や驚きを引き起こすもの。",
-      "ejemplo": "水は圧倒的な高さから落ちていた…"
+      "termino": "魔法のような",
+      "explicacion": "形容詞。魔法にかかっているかのように、並外れたまたは素晴らしい性質を持っているもの。",
+      "ejemplo": "「それは魔法のような場所、隠された楽園だった…」"
     }
   ],
   "sustantivos_clave": [
     {
       "termino": "情熱",
-      "explicacion": "非常に強い感情、何かに対する強い傾倒や熱意。",
-      "ejemplo": "バレリアとマテオはいつも同じ情熱を共有していた…"
+      "explicacion": "抽象名詞。何かに対する強い傾倒または非常に激しい熱意。",
+      "ejemplo": "「…いつも同じ情熱を共有していた：探検すること…」"
     },
     {
       "termino": "伝説",
-      "explicacion": "地元の伝説によると、この滝は一年のうち三日間しか見えなかった…",
-      "ejemplo": "現実と幻想的な要素を混ぜ合わせ、世代から世代へ伝えられる民話。"
+      "explicacion": "普通名詞。伝統によって伝えられる想像上のまたは驚くべき出来事の関係。",
+      "ejemplo": "「地元の伝説によると、この滝は年に3日間しか見えなかった…」"
     },
     {
       "termino": "冒険",
-      "explicacion": "興奮する、危険な、または普通ではない経験。",
-      "ejemplo": "…それが彼らの次の大冒険になると決めた。"
+      "explicacion": "普通名詞。危険な、興奮する、または普通ではない出来事や経験。",
+      "ejemplo": "「…それは彼らの次の大きな冒険になるだろう。」"
     },
     {
-      "termino": "コンパス",
-      "explicacion": "磁北を示す、方向を知るための道具。",
-      "ejemplo": "…マテオがコンパスを確認しながら言った。"
+      "termino": "バランス",
+      "explicacion": "抽象名詞。様々な力や影響が相殺または補償される状態。ここでは身体的な安定性を指します。",
+      "ejemplo": "「『自分のバランスを信じて、下を見ないで』とバレリアは提案した…」"
     },
     {
-      "termino": "トンネル",
-      "explicacion": "山などの障害物を通る地下通路、または掘られた通路。",
-      "ejemplo": "…水によって削られた自然のトンネルを発見した。"
+      "termino": "驚き",
+      "explicacion": "抽象名詞。奇妙な、予期しない、または驚くべきものによって引き起こされる心の印象や動揺。",
+      "ejemplo": "「…驚きを表すのに言葉は必要なかった。」"
     }
   ],
   "expresiones_idiomaticas": [
     {
-      "termino": "二の足を踏まずに",
-      "explicacion": "すぐに行動する、ためらわずに、あまり考えずに。",
-      "ejemplo": "二の足を踏まずに、彼らは装備を準備した…"
+      "termino": "二度考えずに",
+      "explicacion": "ためらったり、あまり考えたりせずに、すぐに行動することを意味する表現。",
+      "ejemplo": "「二度考えずに、彼らは装備を準備した…」"
     },
     {
       "termino": "行き止まり",
-      "explicacion": "解決策や出口が見つからない状況。行き詰まり。",
-      "ejemplo": "行き止まりのように見えた。"
+      "explicacion": "進むことができず、解決策が見つからない状況を描写する表現。文字通り、出口のない通り。",
+      "ejemplo": "「それは行き止まりのように見えた。」"
     },
     {
-      "termino": "息をのんだ",
-      "explicacion": "話せなくなるほど驚いたり、感嘆したりすること。",
-      "ejemplo": "反対側に出ると、二人は息をのんだ。"
-    },
-    {
-      "termino": "時が止まったような",
-      "explicacion": "年月が経っても変わっていない。別の時代に属しているように見える。",
-      "ejemplo": "…時が止まったような隠された楽園。"
+      "termino": "息をのむ",
+      "explicacion": "衝撃的なものを見て、驚き、感嘆し、言葉を失うことを意味する表現。",
+      "ejemplo": "「反対側に出ると、二人とも息をのんだ。」"
     }
   ],
   "funciones_comunicativas": [
     {
-      "termino": "過去の出来事を語る",
-      "explicacion": "主に過去の時制を使って、既に起こった一連の行動や出来事を語ること。",
-      "ejemplo": "旅は夜明けに始まった。彼らは舗装の終わる所までトラックを走らせ、そこからは徒歩で続けた…"
-    },
-    {
       "termino": "指示やアドバイスを与える",
-      "explicacion": "行動を実行するための指針や提案を提供すること。命令形や類似の構造を使うことが多い。",
-      "ejemplo": "「バランスを信じて、下を見るな」と、バレリアは友人を励まそうとして提案した。"
+      "explicacion": "相手の行動を導き、どのように行動すべきかについて提案を提供するために使われる言語機能。",
+      "ejemplo": "「『川の流れに沿って北へ進まなければならない』とマテオは言った…」と「『自分のバランスを信じて、下を見ないで』とバレリアは提案した…」"
     },
     {
-      "termino": "感情と驚きを表現する",
-      "explicacion": "状況に対する感嘆、驚き、その他の強い感情を表すこと。",
-      "ejemplo": "それは魔法のような場所、隠された楽園だった…彼らは驚きを表現するために言葉を必要としなかった。"
+      "termino": "場所や感覚を描写する",
+      "explicacion": "環境、物、または感情状態の特徴を詳細に説明して、心の中にイメージを作り出すことに焦点を当てた言語機能。",
+      "ejemplo": "「水は印象的な高さから落ち、ターコイズ色の湖の上に永久の虹を作り出していた。」"
+    },
+    {
+      "termino": "決定や意図を表現する",
+      "explicacion": "何かをする意思や、ある問題について下された決断を表明する言語機能。",
+      "ejemplo": "「…彼らは正確な場所を共有しないと決めた…」と「彼らはその場所が純粋なまま、大規模な観光から守られてほしいと思った…」"
     }
   ],
   "palabras_clave": [
     "探検する",
-    "滝",
     "地図",
+    "滝",
     "伝説",
-    "冒険",
-    "装備",
-    "夜明け",
-    "トラック",
     "川",
-    "植生",
+    "冒険",
+    "夜明け",
+    "植物",
     "コンパス",
     "写真",
-    "吊り橋",
+    "地形",
+    "橋",
     "バランス",
+    "景色",
     "トンネル",
     "懐中電灯",
     "虹",
-    "ラグーン",
-    "観光",
+    "湖",
+    "宝物",
     "探検隊"
   ],
-  "narrativa": "Valeria y Mateo siempre habían compartido la misma pasión: explorar lugares desconocidos. Un viernes por la noche, mientras revisaban unos mapas antiguos en la biblioteca, encontraron una referencia sobre la \"Cascada de Cristal\". Según la leyenda local, esta cascada solo era visible durante tres días al año, cuando el nivel del río subía lo suficiente. Sin pensarlo dos veces, prepararon sus equipos y decidieron que esa sería su próxima gran aventura.\nEl viaje comenzó al amanecer. Condujeron su camioneta hasta donde terminaba el camino de tierra y, desde allí, continuaron a pie. La vegetación era densa y el aire estaba lleno de humedad. \"Debemos seguir el curso del río hacia el norte\", dijo Mateo mientras consultaba su brújula. Valeria, por su parte, tomaba fotografías de las mariposas exóticas y los árboles gigantes que bloqueaban la luz del sol.\nDespués de caminar por seis horas, el terreno se volvió complicado. Tuvieron que cruzar un puente colgante de madera que crujía con cada paso. A pesar del miedo, ambos mantuvieron la calma. \"Confía en tu equilibrio, no mires hacia abajo\", sugirió Valeria para animar a su amigo. Al cruzar, se dieron cuenta de que el paisaje había cambiado; el suelo ahora estaba cubierto de piedras blancas y el sonido del agua se escuchaba cada vez más fuerte.\nDe repente, el camino desapareció frente a una pared de roca sólida. Parecía un callejón sin salida. Mateo estaba frustrado, pero Valeria notó algo extraño detrás de unas plantas trepadoras. Al mover las hojas, descubrieron un túnel natural tallado por el agua. Entraron con cuidado, usando sus linternas para iluminar las paredes brillantes. Al salir del otro lado, ambos quedaron sin aliento.\nFrente a ellos se encontraba la Cascada de Cristal. El agua caía desde una altura impresionante, creando un arcoíris permanente sobre una laguna de color turquesa. Era un lugar mágico, un paraíso escondido que parecía detenido en el tiempo. El sonido era tan potente que casi no podían escucharse el uno al otro, pero no necesitaban palabras para expresar su asombro.\nPasaron la tarde explorando los alrededores y documentando todo con sus cámaras. Sabían que tenían un tesoro visual en sus manos. Sin embargo, decidieron que no compartirían la ubicación exacta en sus redes sociales. Querían que ese lugar permaneciera puro y protegido del turismo masivo.\nCuando el sol comenzó a ocultarse, iniciaron el regreso. Estaban físicamente exhaustos, pero sus corazones estaban llenos de energía. Habían aprendido que la verdadera aventura no solo consiste en llegar a un destino, sino en tener el valor de buscar lo que otros creen que no existe. Esa noche, bajo las estrellas, ya estaban planeando su siguiente expedición."
+  "narrativa": "La Cascada Escondida\n\nValeria y Mateo siempre habían compartido la misma pasión: explorar lugares desconocidos. Un viernes por la noche, mientras revisaban unos mapas antiguos en la biblioteca, encontraron una referencia sobre la \"Cascada de Cristal\". Según la leyenda local, esta cascada solo era visible durante tres días al año, cuando el nivel del río subía lo suficiente. Sin pensarlo dos veces, prepararon sus equipos y decidieron que esa sería su próxima gran aventura.\nEl viaje comenzó al amanecer. Condujeron su camioneta hasta donde terminaba el camino de tierra y, desde allí, continuaron a pie. La vegetación era densa y el aire estaba lleno de humedad. \"Debemos seguir el curso del río hacia el norte\", dijo Mateo mientras consultaba su brújula. Valeria, por su parte, tomaba fotografías de las mariposas exóticas y los árboles gigantes que bloqueaban la luz del sol.\nDespués de caminar por seis horas, el terreno se volvió complicado. Tuvieron que cruzar un puente colgante de madera que crujía con cada paso. A pesar del miedo, ambos mantuvieron la calma. \"Confía en tu equilibrio, no mires hacia abajo\", sugirió Valeria para animar a su amigo. Al cruzar, se dieron cuenta de que el paisaje había cambiado; el suelo ahora estaba cubierto de piedras blancas y el sonido del agua se escuchaba cada vez más fuerte.\nDe repente, el camino desapareció frente a una pared de roca sólida. Parecía un callejón sin salida. Mateo estaba frustrado, pero Valeria notó algo extraño detrás de unas plantas trepadoras. Al mover las hojas, descubrieron un túnel natural tallado por el agua. Entraron con cuidado, usando sus linternas para iluminar las paredes brillantes. Al salir del otro lado, ambos quedaron sin aliento.\nFrente a ellos se encontraba la Cascada de Cristal. El agua caía desde una altura impresionante, creando un arcoíris permanente sobre una laguna de color turquesa. Era un lugar mágico, un paraíso escondido que parecía detenido en el tiempo. El sonido era tan potente que casi no podían escucharse el uno al otro, pero no necesitaban palabras para expresar su asombro.\nPasaron la tarde explorando los alrededores y documentando todo con sus cámaras. Sabían que tenían un tesoro visual en sus manos. Sin embargo, decidieron que no compartirían la ubicación exacta en sus redes sociales. Querían que ese lugar permaneciera puro y protegido del turismo masivo.\nCuando el sol comenzó a ocultarse, iniciaron el regreso. Estaban físicamente exhaustos, pero sus corazones estaban llenos de energía. Habían aprendido que la verdadera aventura no solo consiste en llegar a un destino, sino en tener el valor de buscar lo que otros creen que no existe. Esa noche, bajo las estrellas, ya estaban planeando su siguiente expedición."
 }
